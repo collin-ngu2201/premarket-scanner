@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-08T04:19:05.905682+00:00",
+"asOf": "2026-12-09T01:17:44.006766+00:00",
 "universe": "S&P Composite 1500 (S&P 500+400+600, Wikipedia/GICS)",
 "scanned": 1503,
 "params": {
@@ -1182,47 +1182,6 @@
 "conf3": 3,
 "symbol": "UFCS",
 "name": "United Fire Group, Inc.",
-"sector": "Financials"
-},
-{
-"yahoo": "CPF",
-"price": 35.12,
-"sma50": 37.18,
-"sma200": 35.99,
-"d200": -0.0249,
-"dSup": 0.0009,
-"dFib": 0.0097,
-"supLevel": 35.09,
-"supKind": "consol",
-"supLines": [
-30.24,
-33.36,
-35.0,
-35.09,
-36.91,
-37.18
-],
-"fibLevel": 35.46,
-"fibRatio": 0.5,
-"fibSwing": "52w",
-"fibLines": [
-32.29,
-34.15,
-35.46,
-36.12,
-36.76,
-37.16,
-37.9,
-38.38,
-38.63,
-39.53
-],
-"hi52": 40.99,
-"lo52": 29.92,
-"aboveMA": false,
-"conf3": 3,
-"symbol": "CPF",
-"name": "Central Pacific Financial Corp.",
 "sector": "Financials"
 },
 {
@@ -2927,6 +2886,47 @@
 "symbol": "AEP",
 "name": "American Electric Power",
 "sector": "Utilities"
+},
+{
+"yahoo": "CPF",
+"price": 35.17,
+"sma50": 37.16,
+"sma200": 36.01,
+"d200": -0.0238,
+"dSup": 0.0023,
+"dFib": 0.0097,
+"supLevel": 35.09,
+"supKind": "consol",
+"supLines": [
+30.24,
+33.36,
+35.0,
+35.09,
+36.91,
+37.16
+],
+"fibLevel": 35.51,
+"fibRatio": 0.5,
+"fibSwing": "52w",
+"fibLines": [
+32.38,
+34.22,
+35.51,
+36.08,
+36.8,
+37.13,
+37.87,
+38.4,
+38.6,
+39.52
+],
+"hi52": 40.99,
+"lo52": 30.03,
+"aboveMA": false,
+"conf3": 3,
+"symbol": "CPF",
+"name": "Central Pacific Financial Corp.",
+"sector": "Financials"
 },
 {
 "yahoo": "HTO",
@@ -9508,44 +9508,6 @@
 "symbol": "FHI",
 "name": "Federated Hermes",
 "sector": "Financials"
-},
-{
-"yahoo": "GHC",
-"price": 1248.05,
-"sma50": 1212.15,
-"sma200": 1150.03,
-"d200": 0.0785,
-"dSup": 0.0288,
-"dFib": 0.0008,
-"supLevel": 1212.15,
-"supKind": "50MA",
-"supLines": [
-1091.88,
-1143.01,
-1212.15
-],
-"fibLevel": 1246.99,
-"fibRatio": 0.236,
-"fibSwing": "rec",
-"fibLines": [
-1076.19,
-1123.15,
-1133.04,
-1156.13,
-1167.85,
-1189.11,
-1192.29,
-1216.74,
-1229.92,
-1246.99
-],
-"hi52": 1295.89,
-"lo52": 1016.37,
-"aboveMA": true,
-"conf3": 2,
-"symbol": "GHC",
-"name": "Graham Holdings",
-"sector": "Consumer Discretionary"
 },
 {
 "yahoo": "GPOR",
@@ -18822,6 +18784,45 @@
 "symbol": "FIBK",
 "name": "First Interstate BancSystem, Inc.",
 "sector": "Financials"
+},
+{
+"yahoo": "GHC",
+"price": 1223.35,
+"sma50": 1213.82,
+"sma200": 1150.8,
+"d200": 0.0593,
+"dSup": 0.0078,
+"dFib": 0.0053,
+"supLevel": 1213.82,
+"supKind": "50MA",
+"supLines": [
+1041.03,
+1091.88,
+1143.01,
+1213.82
+],
+"fibLevel": 1216.81,
+"fibRatio": 0.382,
+"fibSwing": "rec",
+"fibLines": [
+1076.21,
+1123.19,
+1133.06,
+1156.18,
+1167.89,
+1189.18,
+1192.35,
+1216.81,
+1230.01,
+1247.08
+],
+"hi52": 1296.0,
+"lo52": 1016.37,
+"aboveMA": true,
+"conf3": 2,
+"symbol": "GHC",
+"name": "Graham Holdings",
+"sector": "Consumer Discretionary"
 },
 {
 "yahoo": "PRK",
