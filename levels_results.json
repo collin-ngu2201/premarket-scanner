@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-31T21:21:43.744770+00:00",
+"asOf": "2027-01-01T21:41:02.135227+00:00",
 "universe": "S&P Composite 1500 (S&P 500+400+600, Wikipedia/GICS)",
 "scanned": 1503,
 "params": {
@@ -1271,6 +1271,40 @@
 "sector": "Energy"
 },
 {
+"yahoo": "CELH",
+"price": 31.92,
+"sma50": 31.95,
+"sma200": 31.1,
+"d200": 0.0257,
+"dSup": 0.001,
+"dFib": 0.0022,
+"supLevel": 31.95,
+"supKind": "50MA",
+"supLines": [
+27.54,
+27.59,
+31.95,
+33.09
+],
+"fibLevel": 31.99,
+"fibRatio": 0.382,
+"fibSwing": "rec",
+"fibLines": [
+28.77,
+30.38,
+31.21,
+31.99,
+33.98
+],
+"hi52": 59.31,
+"lo52": 23.56,
+"aboveMA": true,
+"conf3": 3,
+"symbol": "CELH",
+"name": "Celsius Holdings",
+"sector": "Consumer Staples"
+},
+{
 "yahoo": "DOC",
 "price": 20.08,
 "sma50": 20.0,
@@ -1389,40 +1423,6 @@
 "conf3": 3,
 "symbol": "LW",
 "name": "Lamb Weston",
-"sector": "Consumer Staples"
-},
-{
-"yahoo": "CELH",
-"price": 31.92,
-"sma50": 31.95,
-"sma200": 31.1,
-"d200": 0.0256,
-"dSup": 0.0011,
-"dFib": 0.0023,
-"supLevel": 31.95,
-"supKind": "50MA",
-"supLines": [
-27.54,
-27.59,
-31.95,
-33.09
-],
-"fibLevel": 31.99,
-"fibRatio": 0.382,
-"fibSwing": "rec",
-"fibLines": [
-28.77,
-30.38,
-31.21,
-31.99,
-33.98
-],
-"hi52": 59.31,
-"lo52": 23.56,
-"aboveMA": true,
-"conf3": 3,
-"symbol": "CELH",
-"name": "Celsius Holdings",
 "sector": "Consumer Staples"
 },
 {
@@ -8124,6 +8124,44 @@
 "sector": "Financials"
 },
 {
+"yahoo": "GNTX",
+"price": 19.75,
+"sma50": 19.82,
+"sma200": 22.32,
+"d200": -0.1299,
+"dSup": 0.0,
+"dFib": 0.0116,
+"supLevel": 19.75,
+"supKind": "swing",
+"supLines": [
+18.63,
+18.92,
+19.75,
+19.82,
+20.48,
+22.28
+],
+"fibLevel": 19.98,
+"fibRatio": 0.786,
+"fibSwing": "rec",
+"fibLines": [
+19.98,
+20.31,
+21.03,
+21.63,
+21.77,
+22.52,
+22.55
+],
+"hi52": 26.48,
+"lo52": 18.63,
+"aboveMA": false,
+"conf3": 2,
+"symbol": "GNTX",
+"name": "Gentex",
+"sector": "Consumer Discretionary"
+},
+{
 "yahoo": "HSTM",
 "price": 25.14,
 "sma50": 28.09,
@@ -8875,11 +8913,11 @@
 "fibSwing": "52w",
 "fibLines": [
 43.25,
-45.81,
+45.8,
 45.84,
 47.65,
-47.85,
-49.28,
+47.84,
+49.27,
 49.47
 ],
 "hi52": 55.35,
@@ -8992,7 +9030,7 @@
 46.21,
 46.75,
 47.95,
-48.05,
+48.06,
 49.36
 ],
 "hi52": 53.58,
@@ -9110,44 +9148,6 @@
 "symbol": "FTV",
 "name": "Fortive",
 "sector": "Industrials"
-},
-{
-"yahoo": "GNTX",
-"price": 19.75,
-"sma50": 19.82,
-"sma200": 22.32,
-"d200": -0.1302,
-"dSup": 0.0003,
-"dFib": 0.0119,
-"supLevel": 19.75,
-"supKind": "swing",
-"supLines": [
-18.63,
-18.92,
-19.75,
-19.82,
-20.48,
-22.28
-],
-"fibLevel": 19.98,
-"fibRatio": 0.786,
-"fibSwing": "rec",
-"fibLines": [
-19.98,
-20.31,
-21.03,
-21.63,
-21.77,
-22.52,
-22.55
-],
-"hi52": 26.48,
-"lo52": 18.63,
-"aboveMA": false,
-"conf3": 2,
-"symbol": "GNTX",
-"name": "Gentex",
-"sector": "Consumer Discretionary"
 },
 {
 "yahoo": "IVT",
@@ -10938,11 +10938,11 @@
 "fibLines": [
 31.32,
 33.37,
-33.73,
+33.53,
 34.81,
-35.26,
-36.26,
-36.34
+35.11,
+36.22,
+36.26
 ],
 "hi52": 40.92,
 "lo52": 28.7,
@@ -12767,11 +12767,11 @@
 "fibSwing": "52w",
 "fibLines": [
 19.48,
-19.95,
+19.9,
 20.43,
-20.8,
+20.77,
 21.11,
-21.4,
+21.38,
 21.78
 ],
 "hi52": 23.95,
@@ -18902,7 +18902,7 @@
 56.03,
 57.09,
 57.48,
-58.92,
+58.93,
 59.58
 ],
 "hi52": 63.61,
@@ -19650,7 +19650,7 @@
 "fibSwing": "52w",
 "fibLines": [
 35.12,
-37.41,
+37.4,
 38.16
 ],
 "hi52": 49.34,
@@ -19841,7 +19841,7 @@
 97.02,
 101.79,
 102.88,
-107.34,
+107.33,
 108.75
 ],
 "hi52": 127.74,
@@ -20622,9 +20622,9 @@
 "price": 168.82,
 "sma50": 163.36,
 "sma200": 178.5,
-"d200": -0.0574,
+"d200": -0.0573,
 "dSup": 0.0051,
-"dFib": 0.0148,
+"dFib": 0.0147,
 "supLevel": 169.68,
 "supKind": "swing",
 "supLines": [
